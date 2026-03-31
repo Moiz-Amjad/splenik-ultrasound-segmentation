@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+backend/venv/
+backend/.venv/
+
+# Data (large / generated files)
+backend/data/scans/*.png
+backend/data/masks/*.png
+backend/data/npz_cache/
+*.db
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
